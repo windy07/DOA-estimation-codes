@@ -1,0 +1,1 @@
+[U2,S2]=mlsvd(tensor);
